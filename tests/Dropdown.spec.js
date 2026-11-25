@@ -71,17 +71,8 @@ await page.waitForSelector("(//div[@class='s-suggestion-container'])[1]")
 // await page.waitForTimeout(3000);
 
 //*keyboard actions
-await page.keyboard.press("ArrowDown");
-await page.keyboard.press("Enter");
-await page.waitForTimeout(3000);
+// await page.keyboard.press("ArrowDown");
+// await page.keyboard.press("Enter");
+// await page.waitForTimeout(3000);
 
-
-
-
-
-
-
-
-
-
-})
+ })
