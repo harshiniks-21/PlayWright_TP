@@ -1,27 +1,23 @@
 import{test,expect} from "@playwright/test"
-test("Frames",async({page})=> {
-    await page.goto("https://ui.vision/demo/webtest/frames/");
-    //! How to print total frames in the page.
-    let frames=await page.frames()
-    console.log(frames.length);
-    for( let frm of frames)
-    {
-         console.log(await frm.title())
-    }
-    console.log(await page.title())
-})
-
-// test("framebyurl",async({page})=>{
+// test("Frames",async({page})=> {
 //     await page.goto("https://ui.vision/demo/webtest/frames/");
-//      let frame1 = page.frame({
-//     url: "https://ui.vision/demo/webtest/frames/frame_1"
+//     //! How to print total frames in the page.
+//     let frames=await page.frames()
+//     console.log(frames.length);
+//     for( let frm of frames)
+//     {
+//          console.log(await frm.title())
+//     }
+//     console.log(await page.title())
 // })
-// console.log(frame1)
-//        await frame1.locator("//input[@name='mytext1']").fill("asdfghj")
-//        await expect(await frame1.locator("//input[@name='mytext1']").inputValue()).toContain('asdfghj');
 
-
-//  })
+    test("framebyurl",async({page})=>{
+       await page.goto("https://ui.vision/demo/webtest/frames/");
+       let frame1 = page.frame({url: "https://ui.vision/demo/webtest/frames/frame_1"})
+       console.log(frame1)
+       await frame1.locator("//input[@name='mytext1']").fill("asdfghj")
+       await expect(await frame1.locator("//input[@name='mytext1']").inputValue()).toContain('asdfghj');
+    })
 //  //! using frame locator:
  //src="frame_1.html"
 //  test.only("framelocator",async({page})=>{
