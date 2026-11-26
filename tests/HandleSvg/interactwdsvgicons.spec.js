@@ -6,7 +6,7 @@ test("SVG Handling",async({page})=>{
             await page.goto(URL);
         });
         test('Locate SVG root and Assert Visible',async({page})=>{
-            
+             
         })
     })
 })
