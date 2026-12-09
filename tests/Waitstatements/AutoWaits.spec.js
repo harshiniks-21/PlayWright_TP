@@ -12,6 +12,6 @@ await page.locator("button#submit").click({timeout:1000});//in this way we can s
 test("Fill-2",async({page})=>{
 //page.setDefaultTimeout(3000)//when the locator is wrong it will wait 30sec then it will throw the error but we can customize the wait by using this line.inthis case it will wait only for 3 seconds and it will throw error in case locator doesn't match with any one of it's address.
 await page.goto("https://demoapps.qspiders.com/ui/radio?sublist=0");
-await page.locator("input#attendd").check();
+await page.locator("input#attendd").check();//*auto-wait
 })
 //!  If we want to add scripts for all the files which is present inside our test folder we can set time under use section in config file =>actionTimeout:5000
