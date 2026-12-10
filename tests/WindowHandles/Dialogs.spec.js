@@ -9,8 +9,15 @@ page.on("dialog",async(dialog)=>{
     }else if(dialog.type()=='confirm'){
         await dialog.accept('OK');
     }else if(dialog.type()=='prompt'){
-        console.log(await dialog.defaultValue())
+        console.log(await dialog.defaultValue());
+        if(dialog.defaultValue()=="TOM")
+            {
+            console.log(await dialog.defaultValue())
+            }
+        else
+            {
         await dialog.accept('Harshini');
+            }
     }
 })
     await page.getByRole('button',{name:'Simple Alert'}).click();
