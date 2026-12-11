@@ -26,12 +26,10 @@ test("Upload single file from the local Storage",async({page})=>{
 test.only("Upload multiple files from local device",async({page})=>{
     await page.goto("https://testautomationpractice.blogspot.com/");
     await page.locator("#multipleFilesInput").setInputFiles(["C:/Users/DELL/OneDrive/Attachments/textfile.txt","C:/Users/DELL/OneDrive/Attachments/Excel.xlsx"])
+    //! Remove the attached Files.
+    await page.locator("#multipleFilesInput").setInputFiles([]);
     await page.getByRole("button",{name:"Upload Multiple Files"}).click();
-    await page.waitForTimeout(4000);
-
-
-
-
+    await page.waitForTimeout(2000);
 })
 
 
