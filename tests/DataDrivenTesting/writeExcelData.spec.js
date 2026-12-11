@@ -36,4 +36,3 @@ test.only("auto-suggestion from amazon",async({page})=>{
     }
      await book.xlsx.writeFile(path.join(__dirname,"Excel.xlsx"))
 })
-
