@@ -1,5 +1,5 @@
 import{test,expect} from "@playwright/test"
-test.skip("Single new Tab",async({browser})=>{
+test("Single new Tab",async({browser})=>{
      let context=await browser.newContext();
      let page1=await context.newPage()
      await page1.goto("https://www.amazon.in/");
@@ -7,14 +7,13 @@ test.skip("Single new Tab",async({browser})=>{
      await page2.goto("https://www.flipkart.com/")
 })
 
-test("Flipkart",async({page})=>{
+test.only("Flipkart",async({page})=>{
     await page.goto("https://www.flipkart.com/");
     await page.locator(".b3wTlE").click();
     await page.locator('input[class="nw1UBF v1zwn26"]').first().fill("Shoes");
     await page.locator(".XFwMiH").first().click();
-    await
     await page.locator(".MZeksS").first().click();
-
+    await page.waitForTimeout(3000);
 })
 
 test("RedBus",async({browser})=>{
@@ -53,7 +52,7 @@ test("Flipkart-popup",async({browser})=>{
 
 
 
-test.only("Multiple Window Handling",async({browser})=>{
+test("Multiple Window Handling",async({browser})=>{
     let context=await browser.newContext();
     let page=await context.newPage()
     await page.goto("https://demoapps.qspiders.com/ui/browser/multipleWindow?sublist=2");
