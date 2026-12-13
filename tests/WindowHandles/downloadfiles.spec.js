@@ -10,11 +10,11 @@ test("Download Files",async({page})=>{
     console.log(await pro.path());
     await page.waitForTimeout(4000);
 })
-    test("Downloadd Files",async({page})=>{
+    test.only("Downloadd Files",async({page})=>{
     await page.goto("https://demoapps.qspiders.com/ui/download?sublist=0");
     await page.locator("#writeArea").fill("Hi");
     let [pro]=await Promise.all([
-    page.waitForEvent("download"),
+    page.waitForEvent("download"), 
     await page.getByRole("button",{name:"Download"}).click()]);
     let downloadFolder="E:/Playwright_TP/tests/SavedownloadedFiles";
     let filename=pro.suggestedFilename();
@@ -34,7 +34,7 @@ test("Download Files",async({page})=>{
     })
 
     //!without using Promise.all()
-     test.only("Download the File without using Promise.all",async({page})=>{
+     test("Download the File without using Promise.all",async({page})=>{
     await page.goto("https://demoapps.qspiders.com/ui/download?sublist=0");
     await page.locator("#writeArea").fill("Hi");
     let download=page.waitForEvent("download");
@@ -54,4 +54,4 @@ test("Download Files",async({page})=>{
             console.log(`No such File or Directory`)
         }
     })
-    
+
