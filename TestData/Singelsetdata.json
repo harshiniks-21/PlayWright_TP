@@ -1,3 +1,15 @@
+[{
+    "url":"https://practicetestautomation.com/practice-test-login/",
+    "Username":"student",
+    "Password":"Password123"
+},
 {
-    "greet":"HELLO"
-}
+     "url":"https://practicetestautomation.com/practice-test-login/",
+    "Username":"student",
+    "Password":"Password103"
+},
+{
+     "url":"https://practicetestautomation.com/practice-test-login/",
+    "Username":"student",
+    "Password":"Password128"
+}]
