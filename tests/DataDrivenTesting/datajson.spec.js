@@ -4,12 +4,12 @@ import fs from "fs"
 //? fs[File System] is a module which comes with nodejs =>it will provide some of API's through which we can read,write,delete or modify the files.
 let datafile=fs.readFileSync('E:/Playwright_TP/TestData/Singelsetdata.json')
 let data=JSON.parse(datafile);
-// test("Fetch Single Data from Json file",async({page})=>{
-//     data.forEach(d=>{
-//         console.log(d.greet)
-//     });
+test("Fetch Single Data from Json file",async({page})=>{
+    data.forEach(d=>{
+        console.log(d.greet)
+    }); 
 
-// })
+})
 test("Fetch the credentials from json",async({page})=>{
     await page.goto(data.url);
     await page.locator("#username").fill(data.Username);
