@@ -1,8 +1,9 @@
 import{test} from "@playwright/test"
 test("GetBy Methods",async({page})=>{
     await page.goto("https://practicetestautomation.com/practice-test-login/");
-   //await page.getByLabel("username").fill("harshini12@gmail.com");
+    //await page.getByLabel("username").fill("harshini12@gmail.com");
     await page.getByLabel("username",{exact:false}).fill("harshini12@gmail.com");
+    //?can be used to fetch text inside Label tag.
 })
 
 //? 2.getByPlaceHolder(“placeholderText”)
@@ -10,7 +11,7 @@ test("Placeholder",async({page})=>{
     await page.goto("https://www.amazon.in/");
     await page.getByPlaceholder("Search Amazon.in").fill("iphone 17 pro");
 })
-//? 3.getByText("tetxvalue")
+//? 3.getByText("textvalue")
 test("TextValue",async({page})=>{
     await page.goto("https://practicetestautomation.com/practice-test-login/");
     await page.getByText("Submit").click();
