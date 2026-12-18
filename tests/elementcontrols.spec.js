@@ -19,7 +19,7 @@ test("ElementControl",async({page})=>{
     //?TextContent()
     // let text=await page.locator("//section[@class='poppins text-[14px]' and text()='Radio Button']").textContent();
     // console.log(text);
-    //?allTextContents()
+    //?allTextContents() 
     // let  altxt=await page.locator("//section[@class='poppins text-[14px]']").allTextContents();
     // await page.goto("https://demoapps.qspiders.com/ui/dropdown?sublist=0")
     // // console.log(altxt)//return all the matching elements within an array in the form of array of string.
