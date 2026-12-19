@@ -5,7 +5,7 @@ test("ElementControl",async({page})=>{
     //  await page.locator("#name").fill("Harshini")
     //  //?type
     //  await page.locator("#email").type("harshiniks1@gmail.com")
-    //  //?click()
+    //  //?click() 
     // //  await page.locator("//button[text()='Register']").click()
     // //  await page.pause(3000);
     // //?inputvalue:=>used to get the text from a text field.
