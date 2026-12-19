@@ -1,7 +1,7 @@
 import{test} from "@playwright/test"
 test("ElementControl",async({page})=>{
     //  await page.goto("https://demoapps.qspiders.com/ui?scenario=1");
-    //  //?fill()
+    //  //?fill() 
     //  await page.locator("#name").fill("Harshini")
     //  //?type
     //  await page.locator("#email").type("harshiniks1@gmail.com")
