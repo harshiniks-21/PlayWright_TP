@@ -1,3 +1,7 @@
+//! Fixtures:
+//* A Fixture is a reusable piece of Set-Up code that prepares something before a Test Starts
+//* and closes immediatly after the Test Ends. 
+//? It helps us to Avoid Writing the same Set-up code again and again.for ex:=>almost every test needs to open a browser,creates a new page.
 //!Page fixture
 import{test} from "@playwright/test"
 // test("fixtures",async({page})=>{
