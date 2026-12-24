@@ -4,7 +4,8 @@ test("KeyboardActions",async({page})=>{
     // await page.locator("input#name").fill("Harsh");
     //!type
     // await page.locator("input#name").type("Harshh");
-    // await page.type("input#name","Harshini")
+    // await page.type("input#name","Harshini") 
+    //[or] use click and type irt next.
     // await page.locator("input#name").click();
     // await page.waitForTimeout(4000);
     // await page.keyboard.type("Harshini KS")
@@ -23,7 +24,7 @@ test("KeyboardActions",async({page})=>{
     await page.keyboard.up("S");
     await page.waitForTimeout(2000);
 
-    //!press(will do both down and up,whoch means it will do click and release)
+    //!press(will do both down and up,which means it will do click and release)
     await page.keyboard.press('Tab');
     await page.keyboard.type("harshini1@gmail.com");
     await page.keyboard.press("Control+A")

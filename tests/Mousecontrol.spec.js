@@ -3,7 +3,7 @@ import{test} from "@playwright/test"
     //!click
     //  await page.goto("https://demoapps.qspiders.com/ui/button");
     //  await page.locator("//button[@id='btn']").click();//By default the click method  is doing left click.
-     //for this normal click in the mouse it will click left click.
+     //?for this normal click in the mouse it will Perform left click.
     //!right click
     // await page.goto("https://demoapps.qspiders.com/ui/button/buttonRight?sublist=1");
     // await page.locator("//button[@id='btn_a']").click({button: "right"})
