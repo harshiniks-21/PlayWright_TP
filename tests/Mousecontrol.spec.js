@@ -1,5 +1,5 @@
 import{test} from "@playwright/test"
-//test("Mousecontrol",async({page})=>{
+test.only("Mousecontrol",async({page})=>{
     //!click
     //  await page.goto("https://demoapps.qspiders.com/ui/button");
     //  await page.locator("//button[@id='btn']").click();//By default the click method  is doing left click.
@@ -13,12 +13,12 @@ import{test} from "@playwright/test"
     // //await page.locator("//button[@id='btn_a']").dblclick()
     // await page.locator("//button[@id='btn_a']").click({clickCount:2})
     //!Down & Up
-    // await page.goto("https://demoapps.qspiders.com/ui/clickHold?sublist=0");
-    // await page.locator("//div[@id='circle']").hover()
-    // await page.mouse.down()
-    // await page.waitForTimeout(3000);
-    // await page.mouse.up();
-    // await page.waitForTimeout(3000);/
+    await page.goto("https://demoapps.qspiders.com/ui/clickHold?sublist=0");
+    await page.locator("//div[@id='circle']").hover()
+    await page.mouse.down()
+    await page.waitForTimeout(3000);
+    await page.mouse.up();
+    await page.waitForTimeout(3000);
         //!Disabled or Hidden button.
         // await page.goto("https://demoapps.qspiders.com/ui/button/buttonDisabled?sublist=4");
         //await page.locator("#submit").click({ force: true });//! way-01
@@ -51,8 +51,8 @@ import{test} from "@playwright/test"
 //     await page.waitForTimeout(2000);
 //     await page.locator("//input[@type='checkbox']").scrollIntoViewIfNeeded()
 //     await page.waitForTimeout(4000);
-// })
-test.only("Drag and Drop",async({page})=>{
+})
+test.skip("Drag and Drop",async({page})=>{
 //     await page.goto("https://demoapps.qspiders.com/ui/dragDrop?sublist=0");
 //     await page.locator("//div[text()='Drag Me']").hover()
 //     await page.mouse.down();

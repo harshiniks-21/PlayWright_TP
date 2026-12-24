@@ -20,6 +20,7 @@ page.on("dialog",async(dialog)=>{
             }
     }
 })
+
     await page.getByRole('button',{name:'Simple Alert'}).click();
     await page.getByRole('button',{name:'Confirmation Alert'}).click();
     await expect (page.locator('#demo')).toHaveText('You pressed OK!');

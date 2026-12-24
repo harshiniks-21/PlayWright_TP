@@ -27,7 +27,7 @@ test("Title",async({page})=>{
     await page.getByTitle("Search in").click();
 
 })
-//?6.getByRole()
+//?6.getByRole()-Identifies elements based on their accessibility role and accessible name.[Fetches text inside button tag].
 test("Role",async({page})=>{
 await page.goto("https://www.amazon.in/");
 await page.getByRole("link",{name:'Amazon Pay'}).first().click();
